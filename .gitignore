@@ -1,0 +1,56 @@
+## Ignore Visual Studio temporary files, build results, and user-specific files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+out/
+
+# Rider
+.idea/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Visual Studio profiler
+*.psess
+*.vsp
+*.vspx
+
+# Publish folder
+publish/
+
+# Npm packages
+node_modules/
+
+# Logs
+*.log
+
+# Database files
+*.mdf
+*.ldf
+
+# Local history for some IDEs
+.history/
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+
+# web.config transforms
+*.Transform
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# Others
+*.cache
+*.db
+*.opendb
+*.VC.db
